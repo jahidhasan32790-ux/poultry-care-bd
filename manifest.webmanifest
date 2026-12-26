@@ -1,0 +1,9 @@
+{
+  "name": "Poultry Care BD",
+  "short_name": "Poultry Care",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f4",
+  "theme_color": "#176b45",
+  "description": "Offline-first poultry care and feed calculator"
+}
